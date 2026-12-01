@@ -1,1 +1,1 @@
-#Lightweight CLI torrenting client
+# A fast, minimal, CLI BitTorrent client
